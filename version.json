@@ -1,22 +1,26 @@
 {
-  "version": "0.2.0",
-  "build": 12,
-  "label": "BETA 0.2.0 B12",
-  "released": "2026-12-15",
+  "version": "0.3.0",
+  "build": 13,
+  "label": "BETA 0.3.0 B13",
+  "released": "2026-12-16",
   "notes": [
-    "Cosmetics store, cut into the cliff, with a red carpet and displays",
-    "Birthday Hat (250 coins) and Sunglasses (175 coins); everyone starts with 500 coins",
-    "Wear and take off cosmetics at the mirror's COSMETICS panel; everyone in your room sees them",
-    "PC VR now updates itself, and keeps your progress"
+    "15 new cosmetics: Propeller Beanie, Mushroom Cap, Banana Peel, Chef Hat, Top Hat, Star Shades, Heart Shades, Pixel Shades, Mustache, Backpack, Cape, Angel Wings, Bat Wings, Banana and Revolver",
+    "Animated cosmetics: the propeller spins, the cape flows, wings flap, the banana peel flops and the mustache moves when you talk",
+    "A much bigger cosmetics store with 18 displays and its own mirror",
+    "New COSMETICS panel at both mirrors: 3D previews, tabs for each kind, and TAKE ALL OFF",
+    "Daily quests board by the store: three quests a day that pay coins",
+    "MUTE button on the players board",
+    "Voice moderation: slurs mute your voice for an hour",
+    "Held items sit in your closed hand, and you now see your own cosmetics"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b12/FRIMVO_PCVR_B12.zip",
-    "size": 301831170,
-    "sha256": "115AFFEAE0A92E61C1128BD2C0537565E9A6186E973EDD97A326F768F213DF28"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b13/FRIMVO_PCVR_B13.zip",
+    "size": 355812770,
+    "sha256": "D72FB5844453408F3BA457E47990C6CEB8AD35FDB7DCDA06EE4E991DE1B08D79"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b12/FRIMVO_Quest_B12.apk",
-    "size": 199533910,
-    "sha256": "7A03FEF658D8025CF4E86F2EEBA5A9C68D39BF6FCC8DA24B8AEFD3FBC651E0C5"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b13/FRIMVO_Quest_B13.apk",
+    "size": 244983944,
+    "sha256": "75095E35A21E77BD763F7EFBC1121B8BDE2D098C3F30698EC0823153F0F6F0A4"
   }
 }
