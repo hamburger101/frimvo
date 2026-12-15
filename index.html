@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRIMVO</title>
+<meta name="description" content="FRIMVO: a free co-op gorilla movement game for Meta Quest and PC VR. Swing, climb and swim through a jungle lobby with your friends.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero" style="background-image: linear-gradient(180deg, rgba(8,24,15,.55), rgba(8,24,15,.92)), url('img/hero.jpg')">
+  <nav>
+    <a class="brand" href="#"><img src="img/icon.png" alt="" width="36" height="36"> FRIMVO</a>
+    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#install">How to install</a><a href="#news">What's new</a></div>
+  </nav>
+  <div class="hero-text">
+    <h1>FRIMVO</h1>
+    <p class="tag">A free co-op gorilla movement game for <b>Meta Quest</b> and <b>PC VR</b>.<br>Swing, climb and swim through a jungle with your friends.</p>
+    <div class="buttons">
+      <a class="btn pc" data-get="pcvr" href="#download">Download for PC VR</a>
+      <a class="btn quest" data-get="quest" href="#download">Download for Quest</a>
+    </div>
+    <p class="version"><span id="label">Loading the latest version…</span></p>
+  </div>
+</header>
+
+<main>
+
+<section id="download">
+  <h2>Download</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>PC VR</h3>
+      <p>For SteamVR headsets, including a Quest on Link, Air Link or Steam Link.</p>
+      <a class="btn pc" data-get="pcvr" href="#">Download for PC VR</a>
+      <p class="small" id="pcvr-size"></p>
+      <p class="small">Updates itself: when a new version comes out, the game downloads it and restarts. Your coins, cosmetics, name, color and settings are kept.</p>
+    </div>
+    <div class="card">
+      <h3>Meta Quest</h3>
+      <p>Open this page in the Quest browser and download the APK, then install it.</p>
+      <a class="btn quest" data-get="quest" href="#">Download for Quest</a>
+      <p class="small" id="quest-size"></p>
+      <p class="small">Download each new version from here. Quest and PC VR players play together, as long as both are on the newest version.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>What's in FRIMVO</h2>
+  <div class="features">
+    <figure><img src="img/spawn.jpg" alt="The FRIMVO lobby"><figcaption><b>Arm movement.</b> Push off the ground and walls with your hands to run, jump and climb.</figcaption></figure>
+    <figure><img src="img/multiplayer.jpg" alt="Several frimvos in the lobby"><figcaption><b>Play together.</b> Public rooms of up to 10, or a private room with a code. Quest and PC VR in the same rooms.</figcaption></figure>
+    <figure><img src="img/talk.jpg" alt="A frimvo talking"><figcaption><b>Proximity voice.</b> Voices fade with distance and every frimvo's mouth moves when they talk.</figcaption></figure>
+    <figure><img src="img/computer.jpg" alt="The FrimvoOS computer"><figcaption><b>FrimvoOS.</b> Poke the keyboard to join rooms, pick your name and color, and change settings.</figcaption></figure>
+    <figure><img src="img/store.jpg" alt="The cosmetics store"><figcaption><b>Cosmetics store.</b> Through the cliff, down the red carpet: hats and glasses to buy with coins.</figcaption></figure>
+    <figure><img src="img/wearing.jpg" alt="A frimvo wearing a party hat and sunglasses"><figcaption><b>Wear them.</b> Put cosmetics on at the mirror. Everyone in your room sees them.</figcaption></figure>
+    <figure><img src="img/board.jpg" alt="The players board"><figcaption><b>Friends.</b> The players board lists your room: add friends, see who's online and join them.</figcaption></figure>
+    <figure><img src="img/waterfall.jpg" alt="The waterfall and pool"><figcaption><b>Swim.</b> Stroke through the waterfall pool or dive to the bottom of the deep pool.</figcaption></figure>
+    <figure><img src="img/treehouse.jpg" alt="The treehouse"><figcaption><b>Climb.</b> A giant tree with a treehouse, rope bridges, a lookout tower and a crystal cave.</figcaption></figure>
+  </div>
+</section>
+
+<section id="install">
+  <h2>How to install</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>PC VR (SteamVR)</h3>
+      <ol>
+        <li>Download the PC VR zip and unzip <b>all</b> of it into its own folder (not inside the zip).</li>
+        <li>In Steam: <b>Games → Add a Non-Steam Game to My Library → Browse</b>, pick <code>Frimvo.exe</code> in that folder.</li>
+        <li>In SteamVR: <b>Settings → OpenXR → Set SteamVR as OpenXR Runtime</b>.</li>
+        <li>With SteamVR running, press <b>Play</b> on FRIMVO in Steam.</li>
+      </ol>
+      <p class="small">If Windows says "Windows protected your PC", choose <b>More info → Run anyway</b>. The game isn't signed because it's a free fan game.</p>
+    </div>
+    <div class="card">
+      <h3>Meta Quest</h3>
+      <ol>
+        <li>Open this page in the Quest browser and download the APK.</li>
+        <li>Open your downloads and install the APK (allow installs from unknown sources if the headset asks).</li>
+        <li>FRIMVO shows up under <b>Unknown Sources</b> in your apps.</li>
+      </ol>
+      <p class="small">Some headsets only install APKs with Developer Mode on. Then install it with SideQuest from a PC.</p>
+    </div>
+  </div>
+  <div class="card controls">
+    <h3>Controls</h3>
+    <ul>
+      <li><b>Move:</b> push the ground and walls with your hands</li>
+      <li><b>Turn:</b> right stick</li>
+      <li><b>Talk:</b> hold Y (or choose open mic in SETTINGS)</li>
+      <li><b>Fingers:</b> grip, trigger and X/A close each finger</li>
+      <li><b>Computer and buttons:</b> poke them with a finger</li>
+    </ul>
+  </div>
+</section>
+
+<section id="news">
+  <h2>What's new</h2>
+  <div class="card"><h3 id="news-label">Latest version</h3><ul id="notes"><li>Loading…</li></ul></div>
+</section>
+
+</main>
+
+<footer>
+  <p>FRIMVO is a free fan-made game. It is not affiliated with or endorsed by Meta or Valve.</p>
+  <p>Music: CC0 tracks from OpenGameArt (MintoDog, Emmntt, Pro Sensory). Sounds: CC0 packs by Kenney and rubberduck. Font: ByteBounce.</p>
+</footer>
+
+<script>
+// version.json is the same file the PC VR game reads to update itself
+const fmt = b => b > 1e9 ? (b / 1e9).toFixed(1) + ' GB' : Math.round(b / 1e6) + ' MB';
+fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+  .then(r => r.json())
+  .then(v => {
+    document.getElementById('label').textContent = 'Latest: ' + v.label;
+    document.getElementById('news-label').textContent = v.label;
+    for (const a of document.querySelectorAll('[data-get]')) {
+      const f = v[a.dataset.get];
+      if (f && f.url) a.href = f.url;
+    }
+    if (v.pcvr && v.pcvr.size) document.getElementById('pcvr-size').textContent = v.label + ' · ' + fmt(v.pcvr.size) + ' zip';
+    if (v.quest && v.quest.size) document.getElementById('quest-size').textContent = v.label + ' · ' + fmt(v.quest.size) + ' APK';
+    const ul = document.getElementById('notes');
+    ul.innerHTML = '';
+    for (const n of (v.notes || [])) { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li); }
+  })
+  .catch(() => { document.getElementById('label').textContent = ''; });
+</script>
+</body>
+</html>
