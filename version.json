@@ -1,26 +1,26 @@
 {
-  "version": "0.3.0",
-  "build": 13,
-  "label": "BETA 0.3.0 B13",
+  "version": "0.3.1",
+  "build": 14,
+  "label": "BETA 0.3.1 B14",
   "released": "2026-12-16",
   "notes": [
-    "15 new cosmetics: Propeller Beanie, Mushroom Cap, Banana Peel, Chef Hat, Top Hat, Star Shades, Heart Shades, Pixel Shades, Mustache, Backpack, Cape, Angel Wings, Bat Wings, Banana and Revolver",
-    "Animated cosmetics: the propeller spins, the cape flows, wings flap, the banana peel flops and the mustache moves when you talk",
-    "A much bigger cosmetics store with 18 displays and its own mirror",
-    "New COSMETICS panel at both mirrors: 3D previews, tabs for each kind, and TAKE ALL OFF",
-    "Daily quests board by the store: three quests a day that pay coins",
-    "MUTE button on the players board",
-    "Voice moderation: slurs mute your voice for an hour",
-    "Held items sit in your closed hand, and you now see your own cosmetics"
+    "New OFFLINE button on the players board: appear offline to your friends",
+    "Swimming down is much easier, and dives carry you deeper",
+    "UNBLOCK button, and a list of everyone you've blocked on the PENDING tab",
+    "Friend alerts on the board: requests, accepted requests, friends joining and coming online",
+    "Online friend and pending request counts on the board tabs",
+    "Friends show their fur color and when you last saw them",
+    "Friends' name tags are green",
+    "Colors on the board now match the game"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b13/FRIMVO_PCVR_B13.zip",
-    "size": 355812770,
-    "sha256": "D72FB5844453408F3BA457E47990C6CEB8AD35FDB7DCDA06EE4E991DE1B08D79"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b14/FRIMVO_PCVR_B14.zip",
+    "size": 355830668,
+    "sha256": "315C0C5AE4557B1EB7D819207F68539075C455EF8A99737BAB5CAAB144F1D956"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b13/FRIMVO_Quest_B13.apk",
-    "size": 244983944,
-    "sha256": "75095E35A21E77BD763F7EFBC1121B8BDE2D098C3F30698EC0823153F0F6F0A4"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b14/FRIMVO_Quest_B14.apk",
+    "size": 245094416,
+    "sha256": "4E232546ACBD5704E6E918972177391841FFACD785C3D6E855DC5BEB27144747"
   }
 }
