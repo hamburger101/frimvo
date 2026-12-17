@@ -1,23 +1,20 @@
 {
   "version": "0.3.2",
-  "build": 16,
-  "label": "BETA 0.3.2 B16",
+  "build": 17,
+  "label": "BETA 0.3.2 B17",
   "released": "2026-12-18",
   "notes": [
-    "Your progress now stays when you update FRIMVO on Quest (install over the old version, don't uninstall)",
-    "Hands now have fur like the rest of your frimvo",
-    "Chairs now sit straight in front of the computer, the daily quests board and the cosmetics panels",
-    "Flower pots are solid, and their plants grow out of the soil",
-    "New Quest players get a player ID from their headset, so it stays the same even after a reinstall"
+    "Fixed: staff badges now reach the owner's Quest",
+    "The computer's NAME page shows whether your device has staff badges"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b16/FRIMVO_PCVR_B16.zip",
-    "size": 359975153,
-    "sha256": "D8C230E4C33AF32CBD15C3E28E1F1562780C2B7DE3A06FBE72A4B3B7EB7C2A9D"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b17/FRIMVO_PCVR_B17.zip",
+    "size": 359975879,
+    "sha256": "52E64D11291B2FB682FBEACAA7539AD8478E50BD8AC4999CD4574D2BCB0E8D30"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b16/FRIMVO_Quest_B16.apk",
-    "size": 249858627,
-    "sha256": "4E96E40BEE2CEC607CE7AC7483068E0BE33288D78FB7748F7227E4DAFD9B0033"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b17/FRIMVO_Quest_B17.apk",
+    "size": 249863435,
+    "sha256": "12B564E5396937BC7CC13E7F2B1E8C0619339B716AAC513E945703F45A577939"
   }
 }
