@@ -1,34 +1,23 @@
 {
   "version": "0.3.2",
-  "build": 15,
-  "label": "BETA 0.3.2 B15",
+  "build": 16,
+  "label": "BETA 0.3.2 B16",
   "released": "2026-12-18",
   "notes": [
-    "Much smoother on PC VR: fixed the low frame rate and stutter, and other frimvos move smoothly and on time",
-    "Louder, clearer voices: quiet mics are boosted automatically, and voices carry better nearby",
-    "The lobby is fully revamped",
-    "New loading screen with a progress bar, and new app icons",
-    "Quest: an UPDATE REQUIRED screen when a new version is out (install it over the old one to keep your progress)",
-    "Quest progress is now kept safely across updates",
-    "PC VR auto-update fixed",
-    "Badges: a free PLAYTESTER badge in the store (plus staff ADMIN and OWNER badges)",
-    "The cosmetics menu shows only what you own, with a new BADGE tab",
-    "Grab your held item with your other hand's side trigger to swap hands",
-    "New banana and revolver models, rounder hands, better finger closing",
-    "Smoother frimvo face with a real mouth that moves when you talk",
-    "Your shadow has a head again, and the chest no longer clips when you look down",
-    "Easier to swim back up; chairs at the computer, mirrors and quests board",
-    "Fixed: the lookout tower quest now completes when you reach the top",
-    "Polished store, computer and leaderboard"
+    "Your progress now stays when you update FRIMVO on Quest (install over the old version, don't uninstall)",
+    "Hands now have fur like the rest of your frimvo",
+    "Chairs now sit straight in front of the computer, the daily quests board and the cosmetics panels",
+    "Flower pots are solid, and their plants grow out of the soil",
+    "New Quest players get a player ID from their headset, so it stays the same even after a reinstall"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b15/FRIMVO_PCVR_B15.zip",
-    "size": 359953482,
-    "sha256": "7CFC3619657F93A9954B8E80EB114F4FED1BDAEC1321F945DBAB0010A9224564"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b16/FRIMVO_PCVR_B16.zip",
+    "size": 359975153,
+    "sha256": "D8C230E4C33AF32CBD15C3E28E1F1562780C2B7DE3A06FBE72A4B3B7EB7C2A9D"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b15/FRIMVO_Quest_B15.apk",
-    "size": 249812267,
-    "sha256": "C2A41997595D7F9867190F8F0280F603E67FDBA9940D798863C1E4D0B3D9AB17"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b16/FRIMVO_Quest_B16.apk",
+    "size": 249858627,
+    "sha256": "4E96E40BEE2CEC607CE7AC7483068E0BE33288D78FB7748F7227E4DAFD9B0033"
   }
 }
