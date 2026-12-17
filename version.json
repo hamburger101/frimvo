@@ -1,26 +1,34 @@
 {
-  "version": "0.3.1",
-  "build": 14,
-  "label": "BETA 0.3.1 B14",
-  "released": "2026-12-16",
+  "version": "0.3.2",
+  "build": 15,
+  "label": "BETA 0.3.2 B15",
+  "released": "2026-12-18",
   "notes": [
-    "New OFFLINE button on the players board: appear offline to your friends",
-    "Swimming down is much easier, and dives carry you deeper",
-    "UNBLOCK button, and a list of everyone you've blocked on the PENDING tab",
-    "Friend alerts on the board: requests, accepted requests, friends joining and coming online",
-    "Online friend and pending request counts on the board tabs",
-    "Friends show their fur color and when you last saw them",
-    "Friends' name tags are green",
-    "Colors on the board now match the game"
+    "Much smoother on PC VR: fixed the low frame rate and stutter, and other frimvos move smoothly and on time",
+    "Louder, clearer voices: quiet mics are boosted automatically, and voices carry better nearby",
+    "The lobby is fully revamped",
+    "New loading screen with a progress bar, and new app icons",
+    "Quest: an UPDATE REQUIRED screen when a new version is out (install it over the old one to keep your progress)",
+    "Quest progress is now kept safely across updates",
+    "PC VR auto-update fixed",
+    "Badges: a free PLAYTESTER badge in the store (plus staff ADMIN and OWNER badges)",
+    "The cosmetics menu shows only what you own, with a new BADGE tab",
+    "Grab your held item with your other hand's side trigger to swap hands",
+    "New banana and revolver models, rounder hands, better finger closing",
+    "Smoother frimvo face with a real mouth that moves when you talk",
+    "Your shadow has a head again, and the chest no longer clips when you look down",
+    "Easier to swim back up; chairs at the computer, mirrors and quests board",
+    "Fixed: the lookout tower quest now completes when you reach the top",
+    "Polished store, computer and leaderboard"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b14/FRIMVO_PCVR_B14.zip",
-    "size": 355830668,
-    "sha256": "315C0C5AE4557B1EB7D819207F68539075C455EF8A99737BAB5CAAB144F1D956"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b15/FRIMVO_PCVR_B15.zip",
+    "size": 359953482,
+    "sha256": "7CFC3619657F93A9954B8E80EB114F4FED1BDAEC1321F945DBAB0010A9224564"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b14/FRIMVO_Quest_B14.apk",
-    "size": 245094416,
-    "sha256": "4E232546ACBD5704E6E918972177391841FFACD785C3D6E855DC5BEB27144747"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b15/FRIMVO_Quest_B15.apk",
+    "size": 249812267,
+    "sha256": "C2A41997595D7F9867190F8F0280F603E67FDBA9940D798863C1E4D0B3D9AB17"
   }
 }
