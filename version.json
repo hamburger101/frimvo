@@ -1,26 +1,21 @@
 {
   "version": "0.4.1",
-  "build": 19,
-  "label": "BETA 0.4.1 B19",
+  "build": 20,
+  "label": "BETA 0.4.1 B20",
   "released": "2026-12-18",
   "notes": [
-    "NEW: FrimCAM - a camera tablet on top of every computer. Grab it with your side trigger",
-    "Modes: SELFIE, 1ST PERSON, 3RD PERSON, with FOV (40-100), SMOOTH (1-9), PORTRAIT, FLIP and MIC",
-    "PHOTO saves a picture and REC saves a video with sound (SP30 / SP60 / HD30 / HD60)",
-    "On PC the desktop window shows the camera while you use it (great for OBS or Discord)",
-    "NEW: a computer in the Sandbox, and a polished Sandbox map and GAMEMODES room",
-    "The Yeti is now a real shaggy white yeti",
-    "Your player ID on the NAME page is hidden until you press Option 2",
-    "FrimvoOS polish, plus the PVP Arena and sync fixes"
+    "FIX: the game no longer crashes when you rip off a frimvo's head as the Yeti (Quest and PC VR)",
+    "FIX: the Yeti's fur no longer turns black in the shade on Quest",
+    "FIX: the PVP Arena blood splats can't cause the same crash"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b19/FRIMVO_PCVR_B19.zip",
-    "size": 368241770,
-    "sha256": "4121653ABA428C82534C6A941A650E2E0484AFCB72122CA6BBFC628CF34CFF8A"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b20/FRIMVO_PCVR_B20.zip",
+    "size": 368240923,
+    "sha256": "E8DC949B8EB9AF75C5B3A84497E71A5858DA77B081BFFD9F2EE5EC0C44E3FD76"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b19/FRIMVO_Quest_B19.apk",
-    "size": 258137843,
-    "sha256": "C5F947CFDE4E3135E0DE4A1F678C4AA4577F19E7A15AA061612876AE8F263DBB"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b20/FRIMVO_Quest_B20.apk",
+    "size": 258136923,
+    "sha256": "09F40EF5D29CE53810C7E8B09B2461DA4A53B85271E5A3510B5042BB7603C717"
   }
 }
