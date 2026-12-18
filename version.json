@@ -1,25 +1,26 @@
 {
-  "version": "0.4.0",
-  "build": 18,
-  "label": "BETA 0.4.0 B18",
+  "version": "0.4.1",
+  "build": 19,
+  "label": "BETA 0.4.1 B19",
   "released": "2026-12-18",
   "notes": [
-    "NEW: GAMEMODES room through a cutout in the mountain - pick LOBBY or SANDBOX",
-    "NEW: Sandbox mode (graphic gore, mature players only) with its own public servers",
-    "Become your FRIMVO or the Yeti at the podiums",
-    "Spawn NPC frimvos on the green pads; punch them, rip off heads (with the spine), arms, or tear them in half",
-    "Realistic anatomy inside every frimvo: bones, organs, cheese-pull flesh strings and blood",
-    "Everyone in a Sandbox room sees the same frimvos and gore, even if they join late",
-    "Voice chat carries much farther"
+    "NEW: FrimCAM - a camera tablet on top of every computer. Grab it with your side trigger",
+    "Modes: SELFIE, 1ST PERSON, 3RD PERSON, with FOV (40-100), SMOOTH (1-9), PORTRAIT, FLIP and MIC",
+    "PHOTO saves a picture and REC saves a video with sound (SP30 / SP60 / HD30 / HD60)",
+    "On PC the desktop window shows the camera while you use it (great for OBS or Discord)",
+    "NEW: a computer in the Sandbox, and a polished Sandbox map and GAMEMODES room",
+    "The Yeti is now a real shaggy white yeti",
+    "Your player ID on the NAME page is hidden until you press Option 2",
+    "FrimvoOS polish, plus the PVP Arena and sync fixes"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b18/FRIMVO_PCVR_B18.zip",
-    "size": 366508463,
-    "sha256": "168EA89A623703504DA579F8ABAB146E78DAB1DB24D79428DA68FD699410A30A"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b19/FRIMVO_PCVR_B19.zip",
+    "size": 368241770,
+    "sha256": "4121653ABA428C82534C6A941A650E2E0484AFCB72122CA6BBFC628CF34CFF8A"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b18/FRIMVO_Quest_B18.apk",
-    "size": 255444735,
-    "sha256": "2E3C2EC964CF5D60809879E4A9B08D6E7E66D7D2A311B4F04F8F8A231900CC53"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b19/FRIMVO_Quest_B19.apk",
+    "size": 258137843,
+    "sha256": "C5F947CFDE4E3135E0DE4A1F678C4AA4577F19E7A15AA061612876AE8F263DBB"
   }
 }
