@@ -1,20 +1,25 @@
 {
-  "version": "0.3.2",
-  "build": 17,
-  "label": "BETA 0.3.2 B17",
+  "version": "0.4.0",
+  "build": 18,
+  "label": "BETA 0.4.0 B18",
   "released": "2026-12-18",
   "notes": [
-    "Fixed: staff badges now reach the owner's Quest",
-    "The computer's NAME page shows whether your device has staff badges"
+    "NEW: GAMEMODES room through a cutout in the mountain - pick LOBBY or SANDBOX",
+    "NEW: Sandbox mode (graphic gore, mature players only) with its own public servers",
+    "Become your FRIMVO or the Yeti at the podiums",
+    "Spawn NPC frimvos on the green pads; punch them, rip off heads (with the spine), arms, or tear them in half",
+    "Realistic anatomy inside every frimvo: bones, organs, cheese-pull flesh strings and blood",
+    "Everyone in a Sandbox room sees the same frimvos and gore, even if they join late",
+    "Voice chat carries much farther"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b17/FRIMVO_PCVR_B17.zip",
-    "size": 359975879,
-    "sha256": "52E64D11291B2FB682FBEACAA7539AD8478E50BD8AC4999CD4574D2BCB0E8D30"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b18/FRIMVO_PCVR_B18.zip",
+    "size": 366508463,
+    "sha256": "168EA89A623703504DA579F8ABAB146E78DAB1DB24D79428DA68FD699410A30A"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b17/FRIMVO_Quest_B17.apk",
-    "size": 249863435,
-    "sha256": "12B564E5396937BC7CC13E7F2B1E8C0619339B716AAC513E945703F45A577939"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b18/FRIMVO_Quest_B18.apk",
+    "size": 255444735,
+    "sha256": "2E3C2EC964CF5D60809879E4A9B08D6E7E66D7D2A311B4F04F8F8A231900CC53"
   }
 }
