@@ -1,21 +1,33 @@
 {
-  "version": "0.4.1",
-  "build": 20,
-  "label": "BETA 0.4.1 B20",
-  "released": "2026-12-18",
+  "version": "0.4.2",
+  "build": 21,
+  "label": "BETA 0.4.2 B21",
+  "released": "2026-12-19",
   "notes": [
-    "FIX: the game no longer crashes when you rip off a frimvo's head as the Yeti (Quest and PC VR)",
-    "FIX: the Yeti's fur no longer turns black in the shade on Quest",
-    "FIX: the PVP Arena blood splats can't cause the same crash"
+    "NEW: tear a frimvo's torso apart in any direction: grab it with both hands anywhere and pull, and tear every piece again as many times as you want, each with stringy flesh, blood and cut organs and bones",
+    "NEW: when the head comes off you choose: pull slowly to drag the spine out bit by bit, or yank it out fast",
+    "NEW: punching a frimvo's head opens up flesh over a detailed skull",
+    "NEW: lost the FrimCAM? Press X to bring it in front of you (after you've taken it off its stand once)",
+    "NEW: real water splashes: droplets, ripples and waves when you hit or swim in the water, and a better waterfall",
+    "CHANGE: the FrimCAM is 1.5x bigger and you can hold it in a hand that has a held cosmetic",
+    "CHANGE: the PVP Arena is completely rebuilt",
+    "CHANGE: the Sandbox map is cleaned up: no more flickering surfaces or floating blocks",
+    "CHANGE: people who aren't your friends can no longer find a way into your private rooms",
+    "FIX: in PVP you can grab frimvos again",
+    "FIX: in PVP, punches no longer freeze a frimvo or make its cosmetics disappear",
+    "FIX: in PVP, losing an arm no longer glitches your view or kills you instantly",
+    "FIX: better PVP hitboxes and better sync between frimvos and the Yeti",
+    "FIX: the Yeti's arms no longer shake",
+    "FIX: the mic sometimes not working"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b20/FRIMVO_PCVR_B20.zip",
-    "size": 368240923,
-    "sha256": "E8DC949B8EB9AF75C5B3A84497E71A5858DA77B081BFFD9F2EE5EC0C44E3FD76"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b21/FRIMVO_PCVR_B21.zip",
+    "size": 371618519,
+    "sha256": "7B9111BE7965B1FAB1560792C45DB19AC6C163FFED7071567F72FF7B44A35B4B"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b20/FRIMVO_Quest_B20.apk",
-    "size": 258136923,
-    "sha256": "09F40EF5D29CE53810C7E8B09B2461DA4A53B85271E5A3510B5042BB7603C717"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b21/FRIMVO_Quest_B21.apk",
+    "size": 264736895,
+    "sha256": "D4F554283F495D82584B71637E0AFDA394145915C6FEA56ACB2B928717F8CB2B"
   }
 }
