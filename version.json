@@ -1,32 +1,34 @@
 {
-  "version": "0.5.0",
-  "build": 23,
-  "label": "BETA 0.5.0 B23",
+  "version": "0.5.1",
+  "build": 24,
+  "label": "BETA 0.5.1 B24",
   "released": "2026-12-19",
   "notes": [
-    "NEW: Be the Monster game mode - vote Normal or Infection, then Backrooms or Metro Station; 3:15 rounds, the monster is picked fairly and never twice in a row",
-    "NEW: Backrooms (Level 0) and Metro Station maps - trains in the metro kill frimvos in their way",
-    "NEW: dead frimvos watch the monster's live view on a monitor in the Be the Monster lobby",
-    "NEW: Be the Monster lobby with a leaderboard, computer, mirror, Yeti podium and a way back to the regular lobby",
-    "NEW: CLOTHES cosmetics - T-shirt, hoodie, flannel, jersey, tank top and puffer jacket that bend with your body",
-    "NEW: gore upgrade - wounds open in stages, eyes burst, jaws break, skulls cave in, organs spill out, blood pools and smears",
-    "NEW: GAMEMODES room has a podium for each mode (Sandbox with a frimvo, Be the Monster with the Yeti)",
-    "CHANGE: glasses and the mustache are now one FACE category",
-    "CHANGE: removed the welcome sign, posters, the random portal and text that wasn't needed",
-    "FIX: the loading screen no longer shows the lobby behind it, and you can't fall out of the map while loading",
-    "FIX: PVP hitboxes now follow the body; cosmetics never count",
-    "FIX: losing an arm in PVP no longer kills you, and you get control back cleanly after a knockdown or hold",
-    "FIX: PVP sync between the Yeti and frimvos, including players who join late",
-    "FIX: injury textures that looked stretched or black"
+    "NEW: x-ray every 30 seconds in Be the Monster - the monster sees survivors through walls and survivors see the monster",
+    "NEW: Metro trains have sound - a rumble as they come, a horn before the station and a screech as they pass",
+    "NEW: the Backrooms is smaller and has 3 floors, with stairs, drop holes and climb spots only frimvos fit through",
+    "NEW: Be the Monster lobby rebuilt as a containment bunker, with a mirror and cosmetics panel",
+    "NEW: a real-looking revolver, and the banana now sits in your palm",
+    "CHANGE: the vote clock only starts when someone votes, and one press on a pad counts until the vote ends",
+    "CHANGE: the monster stays in the map 5 seconds after winning; the win screen says THE MONSTER WINS",
+    "CHANGE: tearing, punches, Yeti footsteps and voices fade with distance in Be the Monster",
+    "CHANGE: more detailed gore - snapped bones in stumps, darker torn flesh, drag smears, bloodier Yeti hands",
+    "FIX: the map vote now shows after the mode vote",
+    "FIX: the Yeti no longer starts stuck in the ceiling",
+    "FIX: your view stays first person when punched or grabbed, and the screen goes black when you die in PVP",
+    "FIX: knocked-down frimvos go fully limp, arms and head too",
+    "FIX: no more floating armless for a few seconds after being sent back to the lobby",
+    "FIX: the PVP Arena RESET button can be pressed again",
+    "FIX: podium statues sit properly on their blocks"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b23/FRIMVO_PCVR_B23.zip",
-    "size": 377473039,
-    "sha256": "EFE694548ABFE7737061E05309C613B39E97D4D39EEF584F0B96CBFB195F97DD"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b24/FRIMVO_PCVR_B24.zip",
+    "size": 379509213,
+    "sha256": "48E80AEC53B1977B3EB4F287B9EFDBBC8ABE2F2245E49375EEAAD56FBB943555"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b23/FRIMVO_Quest_B23.apk",
-    "size": 273003123,
-    "sha256": "8212D2127DF4A7563DC86D47399425E672C537C69ED8140F0085B97BF7BC9DE7"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b24/FRIMVO_Quest_B24.apk",
+    "size": 274811411,
+    "sha256": "CD613AA68E80EBB95DF8938C89FF592A2E5EA92AE98F0A8936D6189BD01FFF02"
   }
 }
