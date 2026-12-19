@@ -1,33 +1,28 @@
 {
-  "version": "0.4.2",
-  "build": 21,
-  "label": "BETA 0.4.2 B21",
+  "version": "0.4.3",
+  "build": 22,
+  "label": "BETA 0.4.3 B22",
   "released": "2026-12-19",
   "notes": [
-    "NEW: tear a frimvo's torso apart in any direction: grab it with both hands anywhere and pull, and tear every piece again as many times as you want, each with stringy flesh, blood and cut organs and bones",
-    "NEW: when the head comes off you choose: pull slowly to drag the spine out bit by bit, or yank it out fast",
-    "NEW: punching a frimvo's head opens up flesh over a detailed skull",
-    "NEW: lost the FrimCAM? Press X to bring it in front of you (after you've taken it off its stand once)",
-    "NEW: real water splashes: droplets, ripples and waves when you hit or swim in the water, and a better waterfall",
-    "CHANGE: the FrimCAM is 1.5x bigger and you can hold it in a hand that has a held cosmetic",
-    "CHANGE: the PVP Arena is completely rebuilt",
-    "CHANGE: the Sandbox map is cleaned up: no more flickering surfaces or floating blocks",
-    "CHANGE: people who aren't your friends can no longer find a way into your private rooms",
-    "FIX: in PVP you can grab frimvos again",
-    "FIX: in PVP, punches no longer freeze a frimvo or make its cosmetics disappear",
-    "FIX: in PVP, losing an arm no longer glitches your view or kills you instantly",
-    "FIX: better PVP hitboxes and better sync between frimvos and the Yeti",
-    "FIX: the Yeti's arms no longer shake",
-    "FIX: the mic sometimes not working"
+    "NEW: hold a torn-off head by its spine and swing it round like a ball on a chain, then let go to throw it (everyone in the room sees it)",
+    "NEW: a RESET button in the PVP Arena clears every dead body, torn-off arm and the blood on the floor for everyone (players lying knocked down stay)",
+    "FIX: the FrimCAM works again: each button only presses the one your finger is on, and photos and videos save properly",
+    "FIX: a torn-off head no longer shows glitched flesh poking through its fur",
+    "FIX: coins, purchases and claimed quests are always saved, also when the headset goes to sleep",
+    "CHANGE: blocking or unfriending someone gives you a new private key straight away, so they can't follow you into your private rooms",
+    "FIX: changing rooms no longer brings old frimvos, a lost arm or being knocked down with you",
+    "FIX: players who join late no longer see frimvos floating in the air",
+    "FIX: torn frimvos stay the same for everyone, also when someone else takes one over",
+    "FIX: in PVP, a player missing an arm no longer dies from any knockdown punch, and a held player stays down while held"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b21/FRIMVO_PCVR_B21.zip",
-    "size": 371618519,
-    "sha256": "7B9111BE7965B1FAB1560792C45DB19AC6C163FFED7071567F72FF7B44A35B4B"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b22/FRIMVO_PCVR_B22.zip",
+    "size": 371492956,
+    "sha256": "9FB1C22BAAC7E43EE0980230AFF825056284900FB0FA4BDE02B1F8B00116D89F"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b21/FRIMVO_Quest_B21.apk",
-    "size": 264736895,
-    "sha256": "D4F554283F495D82584B71637E0AFDA394145915C6FEA56ACB2B928717F8CB2B"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b22/FRIMVO_Quest_B22.apk",
+    "size": 264605151,
+    "sha256": "49917F0309EFA29DC28F276E535EAB976207685DD86420A655D9BF314510D5B8"
   }
 }
