@@ -1,34 +1,29 @@
 {
-  "version": "0.5.1",
-  "build": 24,
-  "label": "BETA 0.5.1 B24",
+  "version": "0.5.2",
+  "build": 25,
+  "label": "BETA 0.5.2 B25",
   "released": "2026-12-19",
   "notes": [
-    "NEW: x-ray every 30 seconds in Be the Monster - the monster sees survivors through walls and survivors see the monster",
-    "NEW: Metro trains have sound - a rumble as they come, a horn before the station and a screech as they pass",
-    "NEW: the Backrooms is smaller and has 3 floors, with stairs, drop holes and climb spots only frimvos fit through",
-    "NEW: Be the Monster lobby rebuilt as a containment bunker, with a mirror and cosmetics panel",
-    "NEW: a real-looking revolver, and the banana now sits in your palm",
-    "CHANGE: the vote clock only starts when someone votes, and one press on a pad counts until the vote ends",
-    "CHANGE: the monster stays in the map 5 seconds after winning; the win screen says THE MONSTER WINS",
-    "CHANGE: tearing, punches, Yeti footsteps and voices fade with distance in Be the Monster",
-    "CHANGE: more detailed gore - snapped bones in stumps, darker torn flesh, drag smears, bloodier Yeti hands",
-    "FIX: the map vote now shows after the mode vote",
-    "FIX: the Yeti no longer starts stuck in the ceiling",
-    "FIX: your view stays first person when punched or grabbed, and the screen goes black when you die in PVP",
-    "FIX: knocked-down frimvos go fully limp, arms and head too",
-    "FIX: no more floating armless for a few seconds after being sent back to the lobby",
-    "FIX: the PVP Arena RESET button can be pressed again",
-    "FIX: podium statues sit properly on their blocks"
+    "NEW: Owner, Admin and Playtester badges redesigned with emblems (crown, shield, sparkle) and shiny rims",
+    "NEW: knocked-down and torn bodies wear your clothes, and the clothes tear apart with the body",
+    "CHANGE: clothing bends with your body - no more hoodie bunching or bare sides when you raise your arms",
+    "CHANGE: more realistic blood - drops hitting at an angle leave long streaks and throw droplets ahead",
+    "FIX: a grabbed living frimvo stays stiff - only a knockout punch or death makes it go limp",
+    "FIX: a head held by its spine no longer keeps spinning when your hand is still",
+    "FIX: FrimCAM first person no longer ends up behind you showing your headless body when running",
+    "FIX: no more glitched stretched strip between a cut-off head and the body",
+    "FIX: punching the ribs no longer makes flesh stick out of the skin beside the wound",
+    "FIX: a broken jaw no longer pokes out under the chin",
+    "FIX: bat wings show from the front as well as the back"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b24/FRIMVO_PCVR_B24.zip",
-    "size": 379509213,
-    "sha256": "48E80AEC53B1977B3EB4F287B9EFDBBC8ABE2F2245E49375EEAAD56FBB943555"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b25/FRIMVO_PCVR_B25.zip",
+    "size": 378516007,
+    "sha256": "00D3B3C498BDC173F67C33BC55CE5436C288E5A477FEF8AF4882D8AFC2E69C0D"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b24/FRIMVO_Quest_B24.apk",
-    "size": 274811411,
-    "sha256": "CD613AA68E80EBB95DF8938C89FF592A2E5EA92AE98F0A8936D6189BD01FFF02"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b25/FRIMVO_Quest_B25.apk",
+    "size": 274573755,
+    "sha256": "C23DB754B6F6A9CAF146D6EFB74C169383036D0662D4D94D2509B83CB3F9F12E"
   }
 }
