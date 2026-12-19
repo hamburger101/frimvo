@@ -1,28 +1,32 @@
 {
-  "version": "0.4.3",
-  "build": 22,
-  "label": "BETA 0.4.3 B22",
+  "version": "0.5.0",
+  "build": 23,
+  "label": "BETA 0.5.0 B23",
   "released": "2026-12-19",
   "notes": [
-    "NEW: hold a torn-off head by its spine and swing it round like a ball on a chain, then let go to throw it (everyone in the room sees it)",
-    "NEW: a RESET button in the PVP Arena clears every dead body, torn-off arm and the blood on the floor for everyone (players lying knocked down stay)",
-    "FIX: the FrimCAM works again: each button only presses the one your finger is on, and photos and videos save properly",
-    "FIX: a torn-off head no longer shows glitched flesh poking through its fur",
-    "FIX: coins, purchases and claimed quests are always saved, also when the headset goes to sleep",
-    "CHANGE: blocking or unfriending someone gives you a new private key straight away, so they can't follow you into your private rooms",
-    "FIX: changing rooms no longer brings old frimvos, a lost arm or being knocked down with you",
-    "FIX: players who join late no longer see frimvos floating in the air",
-    "FIX: torn frimvos stay the same for everyone, also when someone else takes one over",
-    "FIX: in PVP, a player missing an arm no longer dies from any knockdown punch, and a held player stays down while held"
+    "NEW: Be the Monster game mode - vote Normal or Infection, then Backrooms or Metro Station; 3:15 rounds, the monster is picked fairly and never twice in a row",
+    "NEW: Backrooms (Level 0) and Metro Station maps - trains in the metro kill frimvos in their way",
+    "NEW: dead frimvos watch the monster's live view on a monitor in the Be the Monster lobby",
+    "NEW: Be the Monster lobby with a leaderboard, computer, mirror, Yeti podium and a way back to the regular lobby",
+    "NEW: CLOTHES cosmetics - T-shirt, hoodie, flannel, jersey, tank top and puffer jacket that bend with your body",
+    "NEW: gore upgrade - wounds open in stages, eyes burst, jaws break, skulls cave in, organs spill out, blood pools and smears",
+    "NEW: GAMEMODES room has a podium for each mode (Sandbox with a frimvo, Be the Monster with the Yeti)",
+    "CHANGE: glasses and the mustache are now one FACE category",
+    "CHANGE: removed the welcome sign, posters, the random portal and text that wasn't needed",
+    "FIX: the loading screen no longer shows the lobby behind it, and you can't fall out of the map while loading",
+    "FIX: PVP hitboxes now follow the body; cosmetics never count",
+    "FIX: losing an arm in PVP no longer kills you, and you get control back cleanly after a knockdown or hold",
+    "FIX: PVP sync between the Yeti and frimvos, including players who join late",
+    "FIX: injury textures that looked stretched or black"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b22/FRIMVO_PCVR_B22.zip",
-    "size": 371492956,
-    "sha256": "9FB1C22BAAC7E43EE0980230AFF825056284900FB0FA4BDE02B1F8B00116D89F"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b23/FRIMVO_PCVR_B23.zip",
+    "size": 377473039,
+    "sha256": "EFE694548ABFE7737061E05309C613B39E97D4D39EEF584F0B96CBFB195F97DD"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b22/FRIMVO_Quest_B22.apk",
-    "size": 264605151,
-    "sha256": "49917F0309EFA29DC28F276E535EAB976207685DD86420A655D9BF314510D5B8"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b23/FRIMVO_Quest_B23.apk",
+    "size": 273003123,
+    "sha256": "8212D2127DF4A7563DC86D47399425E672C537C69ED8140F0085B97BF7BC9DE7"
   }
 }
