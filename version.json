@@ -1,29 +1,21 @@
 {
-  "version": "0.5.2",
-  "build": 25,
-  "label": "BETA 0.5.2 B25",
-  "released": "2026-12-19",
+  "version": "0.5.3",
+  "build": 26,
+  "label": "BETA 0.5.3 B26",
+  "released": "2026-12-20",
   "notes": [
-    "NEW: Owner, Admin and Playtester badges redesigned with emblems (crown, shield, sparkle) and shiny rims",
-    "NEW: knocked-down and torn bodies wear your clothes, and the clothes tear apart with the body",
-    "CHANGE: clothing bends with your body - no more hoodie bunching or bare sides when you raise your arms",
-    "CHANGE: more realistic blood - drops hitting at an angle leave long streaks and throw droplets ahead",
-    "FIX: a grabbed living frimvo stays stiff - only a knockout punch or death makes it go limp",
-    "FIX: a head held by its spine no longer keeps spinning when your hand is still",
-    "FIX: FrimCAM first person no longer ends up behind you showing your headless body when running",
-    "FIX: no more glitched stretched strip between a cut-off head and the body",
-    "FIX: punching the ribs no longer makes flesh stick out of the skin beside the wound",
-    "FIX: a broken jaw no longer pokes out under the chin",
-    "FIX: bat wings show from the front as well as the back"
+    "FIX: in the PVP Arena, losing an arm while knocked down no longer kills you; you get up with one arm",
+    "FIX: Be the Monster Backrooms: removed invisible walls in wall cracks, low rooms and drop holes that blocked the monster",
+    "FIX: Be the Monster: survivors now spawn far away from the monster"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b25/FRIMVO_PCVR_B25.zip",
-    "size": 378516007,
-    "sha256": "00D3B3C498BDC173F67C33BC55CE5436C288E5A477FEF8AF4882D8AFC2E69C0D"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b26/FRIMVO_PCVR_B26.zip",
+    "size": 378518856,
+    "sha256": "ADCA875F2B496ED35D855C9DA15CCC47F0BF480D4BA9DB9E846B8F3CEFA70E18"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b25/FRIMVO_Quest_B25.apk",
-    "size": 274573755,
-    "sha256": "C23DB754B6F6A9CAF146D6EFB74C169383036D0662D4D94D2509B83CB3F9F12E"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b26/FRIMVO_Quest_B26.apk",
+    "size": 274586815,
+    "sha256": "48D3C2A78DF41388FD4A197C7056713BC890CE48F40D0AD02448763A91F553A1"
   }
 }
