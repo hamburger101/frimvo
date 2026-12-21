@@ -1,32 +1,24 @@
 {
-  "version": "0.5.4",
-  "build": 27,
-  "label": "BETA 0.5.4 B27",
-  "released": "2026-12-20",
+  "version": "0.5.5",
+  "build": 28,
+  "label": "BETA 0.5.5 B28",
+  "released": "2026-12-21",
   "notes": [
-    "NEW: a hydraulic press in the Sandbox pit: press the button and whatever frimvo is under it bursts into pieces",
-    "NEW: a mirror with the cosmetics panel in the Sandbox",
-    "NEW: Be the Monster: heartbeat as the monster gets close, a sting when the round starts, a 30-second warning",
-    "NEW: the Backrooms have stained ceiling tiles, vents, missing tiles and outlets",
-    "NEW: the Metro Station is dirtier and has litter on the platforms",
-    "FIX: punched down in PVP, you now see from inside your own head (first person)",
-    "FIX: a slow, steady pull now rips a head off in PVP",
-    "FIX: your hands no longer trail behind you when you run or fly",
-    "FIX: your hands are no longer bloody when you turn back into a frimvo",
-    "FIX: the white chest patch now tears open with a punched wound",
-    "FIX: torn-off heads no longer have spiky flaps",
-    "FIX: the 1/2/3 frames and the black panel by the spawn boxes in the Sandbox are gone",
-    "FIX: dismembering lags less on Quest",
-    "FIX: walk out of the arena one arm short and the arm comes back"
+    "NEW: a torture wing in the Sandbox, through a door in the north wall, with a guillotine and the hydraulic press",
+    "NEW: a guillotine: press the button and the blade drops, taking the head off whoever is in it",
+    "NEW: the old press pit is now a grinder: start it and its spinning drums shred and swallow any frimvo that falls in",
+    "NEW: the Metro Station is revamped: smaller wall tiles, a darker ceiling, lit platform edges, CCTV cameras, more benches and brighter tunnels",
+    "FIX: movement no longer feels slowed down or janky (your speed was being wiped whenever the frame rate wobbled)",
+    "FIX: less lag the first time you dismember on Quest (gore is warmed up while the game loads)"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b27/FRIMVO_PCVR_B27.zip",
-    "size": 378741879,
-    "sha256": "741A509EC4ADC3EB76A90CC6AAF37892CF2440BCFCA3492345F017C9C76D0EAC"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b28/FRIMVO_PCVR_B28.zip",
+    "size": 379087863,
+    "sha256": "1E04B387C6798DD85DE033B7D4BAA29361BC260688B1EE9C24CB53A82A10677D"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b27/FRIMVO_Quest_B27.apk",
-    "size": 274894691,
-    "sha256": "A8981E8EFE7BEFE659164CD8E3C1FFABEFD53428B73AA5D37D5B91E3C2DC75A5"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b28/FRIMVO_Quest_B28.apk",
+    "size": 275385599,
+    "sha256": "8AD0B5BA90FC924930A66CD98B0C961BFF1489392382AB260DBC0BFB33DD965D"
   }
 }
