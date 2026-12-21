@@ -1,24 +1,20 @@
 {
-  "version": "0.5.5",
-  "build": 28,
-  "label": "BETA 0.5.5 B28",
-  "released": "2026-12-21",
+  "version": "0.5.6",
+  "build": 29,
+  "label": "BETA 0.5.6 B29",
+  "released": "2026-12-22",
   "notes": [
-    "NEW: a torture wing in the Sandbox, through a door in the north wall, with a guillotine and the hydraulic press",
-    "NEW: a guillotine: press the button and the blade drops, taking the head off whoever is in it",
-    "NEW: the old press pit is now a grinder: start it and its spinning drums shred and swallow any frimvo that falls in",
-    "NEW: the Metro Station is revamped: smaller wall tiles, a darker ceiling, lit platform edges, CCTV cameras, more benches and brighter tunnels",
-    "FIX: movement no longer feels slowed down or janky (your speed was being wiped whenever the frame rate wobbled)",
-    "FIX: less lag the first time you dismember on Quest (gore is warmed up while the game loads)"
+    "NEW: experimental hand tracking: turn on HAND TRACKING in the computer's SETTINGS, put your controllers down and play with your bare hands (off by default)",
+    "NEW: with hand tracking, curl your outer fingers to grab, curl your index finger or pinch for the trigger, and tuck your thumb for X/A"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b28/FRIMVO_PCVR_B28.zip",
-    "size": 379087863,
-    "sha256": "1E04B387C6798DD85DE033B7D4BAA29361BC260688B1EE9C24CB53A82A10677D"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b29/FRIMVO_PCVR_B29.zip",
+    "size": 379371332,
+    "sha256": "859F2D20140A06F74CDF36DBFB16A0E9EA5EFE7CE62ADEC0292E90B0D916091A"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b28/FRIMVO_Quest_B28.apk",
-    "size": 275385599,
-    "sha256": "8AD0B5BA90FC924930A66CD98B0C961BFF1489392382AB260DBC0BFB33DD965D"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b29/FRIMVO_Quest_B29.apk",
+    "size": 275927983,
+    "sha256": "357DB6E0A975B2F300633F433B03FBD1873B46A5A0C44635296552BAB5620BEA"
   }
 }
