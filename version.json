@@ -1,20 +1,25 @@
 {
-  "version": "0.5.6",
-  "build": 29,
-  "label": "BETA 0.5.6 B29",
+  "version": "0.5.7",
+  "build": 30,
+  "label": "BETA 0.5.7 B30",
   "released": "2026-12-22",
   "notes": [
-    "NEW: experimental hand tracking: turn on HAND TRACKING in the computer's SETTINGS, put your controllers down and play with your bare hands (off by default)",
-    "NEW: with hand tracking, curl your outer fingers to grab, curl your index finger or pinch for the trigger, and tuck your thumb for X/A"
+    "FIX: the invisible wall across the torture room's door is gone: you can walk in now",
+    "FIX: another invisible wall in the Sandbox hall, by the PVP Arena gate",
+    "FIX: with hand tracking, your frimvo's hands line up with your real hands (they were bent down)",
+    "FIX: a controller you're holding always wins over hand tracking",
+    "NEW: hand tracking is steadier, survives short dropouts and fits any hand size",
+    "NEW: hand tracking thumbs-up: hold it on your left hand to bring the FrimCAM, on your right for push to talk",
+    "NEW: the HAND TRACKING row in SETTINGS shows whether your hands are being tracked"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b29/FRIMVO_PCVR_B29.zip",
-    "size": 379371332,
-    "sha256": "859F2D20140A06F74CDF36DBFB16A0E9EA5EFE7CE62ADEC0292E90B0D916091A"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b30/FRIMVO_PCVR_B30.zip",
+    "size": 379382735,
+    "sha256": "E27C1771D6C5EE1398615243814E964646F19397D3A31029A31265B6BE6C2624"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b29/FRIMVO_Quest_B29.apk",
-    "size": 275927983,
-    "sha256": "357DB6E0A975B2F300633F433B03FBD1873B46A5A0C44635296552BAB5620BEA"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b30/FRIMVO_Quest_B30.apk",
+    "size": 275966715,
+    "sha256": "F0D4312BB6ED330274A0CE3027761211E69AB962252A1BC5A58E292E8957CE20"
   }
 }
