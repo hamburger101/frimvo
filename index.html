@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FRIMVO</title>
 <meta name="description" content="FRIMVO: a free co-op gorilla movement game for Meta Quest and PC VR. Swing, climb and swim through a jungle lobby with your friends.">
-<link rel="icon" href="img/favicon.png">
+<link rel="icon" href="img/favicon.png?v=2">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="hero" style="background-image: linear-gradient(180deg, rgba(8,24,15,.55), rgba(8,24,15,.92)), url('img/hero.jpg')">
   <nav>
-    <a class="brand" href="#"><img src="img/icon.png" alt="" width="36" height="36"> FRIMVO</a>
-    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#install">How to install</a><a href="#news">What's new</a></div>
+    <a class="brand" href="#"><img src="img/icon.png?v=2" alt="" width="36" height="36"> FRIMVO</a>
+    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#install">How to install</a><a href="#news">What's new</a><a id="account-link" class="account-link" href="login.html" hidden>Log in</a></div>
   </nav>
   <div class="hero-text">
     <h1>FRIMVO</h1>
@@ -73,6 +73,7 @@
         <li>In Steam: <b>Games → Add a Non-Steam Game to My Library → Browse</b>, pick <code>Frimvo.exe</code> in that folder.</li>
         <li>In SteamVR: <b>Settings → OpenXR → Set SteamVR as OpenXR Runtime</b>.</li>
         <li>With SteamVR running, press <b>Play</b> on FRIMVO in Steam.</li>
+        <li>The first time, FRIMVO shows a code. Type it at <a href="link.html">the login page</a> on your phone or PC. The same account works on Quest and PC, with the same progress.</li>
       </ol>
       <p class="small">If Windows says "Windows protected your PC", choose <b>More info → Run anyway</b>. The game isn't signed because it's a free fan game.</p>
     </div>
@@ -82,8 +83,9 @@
         <li>Open this page in the Quest browser and download the APK.</li>
         <li>Open your downloads and install the APK (allow installs from unknown sources if the headset asks).</li>
         <li>FRIMVO shows up under <b>Unknown Sources</b> in your apps.</li>
+        <li>The first time, FRIMVO shows a code. Type it at <a href="link.html">the login page</a> on your phone or PC. The same account works on Quest and PC, with the same progress.</li>
       </ol>
-      <p class="small"><b>Updating:</b> download the new APK and install it over the old one. Don't uninstall FRIMVO first: uninstalling erases your coins and cosmetics.</p>
+      <p class="small"><b>Updating:</b> download the new APK and install it over the old one.</p>
       <p class="small">Some headsets only install APKs with Developer Mode on. Then install it with SideQuest from a PC.</p>
     </div>
   </div>
@@ -109,6 +111,7 @@
 <footer>
   <p>FRIMVO is a free fan-made game. It is not affiliated with or endorsed by Meta or Valve.</p>
   <p>Music: CC0 tracks from OpenGameArt (MintoDog, Emmntt, Pro Sensory). Sounds: CC0 packs by Kenney and rubberduck. Font: ByteBounce.</p>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
 </footer>
 
 <script>
@@ -130,6 +133,13 @@ fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
     for (const n of (v.notes || [])) { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li); }
   })
   .catch(() => { document.getElementById('label').textContent = ''; });
+</script>
+<script type="module">
+// the login link shows once accounts are open; someone logged in gets "Account" instead
+import { accountsReady } from './js/firebase-config.js';
+const link = document.getElementById('account-link');
+if (localStorage.getItem('frimvo-signed-in')) { link.textContent = 'Account'; link.href = 'account.html'; }
+link.hidden = !accountsReady;
 </script>
 </body>
 </html>

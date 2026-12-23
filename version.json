@@ -1,23 +1,23 @@
 {
-  "version": "0.5.8",
-  "build": 31,
-  "label": "BETA 0.5.8 B31",
-  "released": "2026-12-22",
+  "version": "0.6.0",
+  "build": 32,
+  "label": "BETA 0.6.0 B32",
+  "released": "2026-12-23",
   "notes": [
-    "FIX: the Sandbox grinder stays on after you press START (a double touch could switch it straight back off)",
-    "FIX: frimvos that land in the grinder's funnel are dragged down to the teeth, dead or alive",
-    "NEW: the grinder chews them up slowly, with more blood, flying chunks and drums that get bloody",
-    "NEW: a waste chute shoots the ground-up remains into a skip, which fills up as you grind",
-    "FIX: players who join later see the grinder running and how full the skip is"
+    "NEW: log in to play. Make an account on the website, then type the code FRIMVO shows you",
+    "NEW: your progress is saved to your account and is the same on Quest and PC",
+    "NEW: already have progress on both? You keep the cosmetics and friends from both, and the higher coin amount",
+    "NEW: log out on the computer's NAME page, or on your account page on the website",
+    "FIX: the website address on the update screen was shown in capitals, which didn't work when typed"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b31/FRIMVO_PCVR_B31.zip",
-    "size": 379538160,
-    "sha256": "A49DA12EF9AF937CF37805B055B5057869512D786999E57EB4ACE368F5E12A8A"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b32/FRIMVO_PCVR_B32.zip",
+    "size": 379582526,
+    "sha256": "5A3C2E78E1827F2B8BA448B35ED1B15CF0876832AE9562129F76786E31EC8E45"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b31/FRIMVO_Quest_B31.apk",
-    "size": 276178295,
-    "sha256": "3269F408DE5FB95C3356E3D4C5FBEC59E79A86A0EC5E8CFC4881EB6686AC9F63"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b32/FRIMVO_Quest_B32.apk",
+    "size": 276566691,
+    "sha256": "48D8EF950215E3742F2AC8E0D5A0BC17CFF2562BB27AD60C264C7616EEAB39E0"
   }
 }
