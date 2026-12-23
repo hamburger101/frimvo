@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Log in your game · FRIMVO</title>
+<link rel="icon" href="img/favicon.png?v=2">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/account.js"></script>
+</head>
+<body class="account-page" data-page="link">
+
+<nav>
+  <a class="brand" href="index.html"><img src="img/icon.png?v=2" alt="" width="36" height="36"> FRIMVO</a>
+  <div class="links"><a href="index.html#download">Download</a><a href="index.html#news">What's new</a></div>
+</nav>
+
+<main class="account-main">
+  <div class="card auth">
+    <h1>Log in your game</h1>
+    <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+    <div id="link" hidden>
+      <form id="link-form" novalidate>
+        <label for="code">The code FRIMVO is showing</label>
+        <input id="code" class="code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="7" aria-describedby="code-hint">
+        <p id="code-hint" class="hint">Only type a code from your own headset or PC. Whoever has that device will play on your account.</p>
+        <button type="submit" class="btn pc wide">Log in my game</button>
+      </form>
+      <p class="switch">Logging in as <b id="link-who"></b><br><button type="button" id="switch-account" class="text-button">Use another account</button></p>
+    </div>
+    <div id="done" hidden>
+      <p class="message good">Done! Your <span id="done-kind"></span> is logged in.</p>
+      <p>Go back to FRIMVO. It carries on by itself in a few seconds.</p>
+      <a class="btn plain wide" href="account.html">Your account</a>
+    </div>
+  </div>
+</main>
+
+<noscript><p class="message note">Turn on JavaScript to log in.</p></noscript>
+</body>
+</html>

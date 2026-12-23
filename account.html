@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your account · FRIMVO</title>
+<link rel="icon" href="img/favicon.png?v=2">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/account.js"></script>
+</head>
+<body class="account-page" data-page="account">
+
+<nav>
+  <a class="brand" href="index.html"><img src="img/icon.png?v=2" alt="" width="36" height="36"> FRIMVO</a>
+  <div class="links"><a href="index.html#download">Download</a><a href="index.html#news">What's new</a></div>
+</nav>
+
+<main class="account-main">
+  <div class="card auth">
+    <h1>Your account</h1>
+    <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+    <div id="account" hidden>
+      <p class="who"><b id="who"></b><span id="who-email"></span></p>
+      <p class="row"><span>Logs in with</span> <b id="ways"></b></p>
+      <div id="verify" class="message note" hidden>Your email isn't confirmed yet. <button type="button" id="resend" class="text-button">Send the email again</button></div>
+      <div id="game" hidden>
+        <h2>FRIMVO</h2>
+        <p class="row"><span>Player name</span> <b id="player"></b></p>
+        <p class="row"><span>Coins</span> <b id="coins"></b></p>
+        <h2>Logged in on</h2>
+        <ul id="devices" class="devices"></ul>
+        <p id="no-devices" class="small" hidden>No headset or PC yet. Start FRIMVO and it shows you a code.</p>
+        <a class="btn pc wide" href="link.html">Log in a headset or PC</a>
+      </div>
+      <p id="game-failed" class="message note" hidden>Can't load your game progress right now. Reload the page to try again.</p>
+      <button type="button" id="logout" class="btn plain wide">Log out of the website</button>
+      <button type="button" id="delete" class="text-button danger">Delete account</button>
+      <form id="delete-form"><div id="delete-box" class="delete-box" hidden>
+        <p><b>Delete your account for good?</b> Your coins, cosmetics, friends and player ID are erased too, and your headset and PC are logged out. This can't be undone.</p>
+        <div id="delete-password-row"><label for="delete-password">Your password</label><input id="delete-password" type="password" autocomplete="current-password"></div>
+        <div class="buttons"><button type="submit" class="btn danger">Delete account</button><button type="button" id="delete-no" class="btn plain">Keep it</button></div>
+      </div></form>
+    </div>
+  </div>
+</main>
+
+<noscript><p class="message note">Turn on JavaScript to log in.</p></noscript>
+</body>
+</html>
