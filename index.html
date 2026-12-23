@@ -73,7 +73,7 @@
         <li>In Steam: <b>Games → Add a Non-Steam Game to My Library → Browse</b>, pick <code>Frimvo.exe</code> in that folder.</li>
         <li>In SteamVR: <b>Settings → OpenXR → Set SteamVR as OpenXR Runtime</b>.</li>
         <li>With SteamVR running, press <b>Play</b> on FRIMVO in Steam.</li>
-        <li>The first time, FRIMVO shows a code. Type it at <a href="link.html">the login page</a> on your phone or PC. The same account works on Quest and PC, with the same progress.</li>
+        <li>The first time, you log in: type your email and password in the game, continue with Google, or type the code it shows at <a href="link.html">the login page</a> on your phone or PC. New? <a href="signup.html">Make an account</a> first. The same account works on Quest and PC, with the same progress.</li>
       </ol>
       <p class="small">If Windows says "Windows protected your PC", choose <b>More info → Run anyway</b>. The game isn't signed because it's a free fan game.</p>
     </div>
@@ -83,7 +83,7 @@
         <li>Open this page in the Quest browser and download the APK.</li>
         <li>Open your downloads and install the APK (allow installs from unknown sources if the headset asks).</li>
         <li>FRIMVO shows up under <b>Unknown Sources</b> in your apps.</li>
-        <li>The first time, FRIMVO shows a code. Type it at <a href="link.html">the login page</a> on your phone or PC. The same account works on Quest and PC, with the same progress.</li>
+        <li>The first time, you log in: type your email and password in the game, continue with Google, or type the code it shows at <a href="link.html">the login page</a> on your phone or PC. New? <a href="signup.html">Make an account</a> first. The same account works on Quest and PC, with the same progress.</li>
       </ol>
       <p class="small"><b>Updating:</b> download the new APK and install it over the old one.</p>
       <p class="small">Some headsets only install APKs with Developer Mode on. Then install it with SideQuest from a PC.</p>
@@ -138,7 +138,7 @@ fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
 // the login link shows once accounts are open; someone logged in gets "Account" instead
 import { accountsReady } from './js/firebase-config.js';
 const link = document.getElementById('account-link');
-if (localStorage.getItem('frimvo-signed-in')) { link.textContent = 'Account'; link.href = 'account.html'; }
+if (localStorage.getItem('frimvo-signed-in') || sessionStorage.getItem('frimvo-signed-in')) { link.textContent = 'Account'; link.href = 'account.html'; }
 link.hidden = !accountsReady;
 </script>
 </body>

@@ -1,14 +1,16 @@
-// Logging in, signing up, the account page, and logging a headset or PC in with the code the game shows.
+// Logging in, signing up, the account page (settings.js has the settings page), and logging a headset or PC in with the code the game shows.
 import { firebaseConfig, accountsReady, microsoftReady } from './firebase-config.js';
 
 const $ = id => document.getElementById(id);
-const page = document.body.dataset.page;          // login, signup, account or link
+const page = document.body.dataset.page;          // login, signup, account, settings or link
 const SEEN = 'frimvo-signed-in';                  // so the home page can say "Account" without loading Firebase
+const STAY = 'frimvo-stay';                       // 'no': logged out when the browser closes (settings, security)
 
 let fb = null, auth = null, store = null;
 const CODE = 'frimvo-code';                       // a code waiting while you log in here first
 let pendingLink = null;                           // a Google/Microsoft login waiting to be joined to an older account
 let busy = false;
+let showSettings = null;                          // fills in the settings page (settings.js)
 
 const MESSAGES = {
   'auth/invalid-email': "That email address doesn't look right.",
@@ -25,6 +27,11 @@ const MESSAGES = {
   'auth/popup-blocked': 'Your browser blocked the login window. Allow pop-ups for this site and try again.',
   'auth/operation-not-allowed': "This way of logging in isn't turned on yet.",
   'auth/unauthorized-domain': "This website isn't allowed to log people in yet.",
+  'auth/requires-recent-login': 'Log out and log in again first, then try again.',
+  'auth/credential-already-in-use': 'That login already belongs to another FRIMVO account.',
+  'auth/provider-already-linked': "That's connected already.",
+  'auth/user-mismatch': 'That is a different account. Pick the one you use for FRIMVO.',
+  'auth/user-token-expired': 'You were logged out. Log in again.',
   'permission-denied': "That code didn't work. Check the game for the newest one and try again.",
   'unavailable': "Can't reach FRIMVO's servers. Check your internet and try again.",
   'resource-exhausted': "FRIMVO's servers are full right now. Try again later.",
@@ -141,11 +148,27 @@ function showAccount(user) {
   $('who-email').textContent = user.displayName && user.email ? user.email : '';
   $('ways').textContent = ways.map(w => WAYS[w] || w).join(', ');
   $('verify').hidden = user.emailVerified || !ways.includes('password');
-  $('delete-password-row').hidden = !ways.includes('password');
   $('account').hidden = false;
 }
 
 const KINDS = { QUEST: 'Quest headset', PC: 'PC' };
+
+/** One logged in headset or PC, with its Log out button. */
+function deviceItem(d, changed) {
+  const li = document.createElement('li'), what = document.createElement('span'), out = document.createElement('button');
+  const day = d.data().at?.toDate().toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  what.textContent = `${KINDS[d.data().kind] || 'Device'}${day ? ', since ' + day : ''}`;
+  out.type = 'button'; out.className = 'text-button'; out.textContent = 'Log out';
+  out.setAttribute('aria-label', `Log out ${what.textContent}`);
+  out.addEventListener('click', () => run(async () => {
+    await fb.deleteDoc(d.ref);
+    li.remove();
+    changed();
+    say('Logged out. That device will ask for a new code within a minute or so.', 'good');
+  }));
+  li.append(what, out);
+  return li;
+}
 
 /** Your player name and coins, and the headsets and PCs logged in to this account. */
 async function showGame(user) {
@@ -156,20 +179,7 @@ async function showGame(user) {
   $('player').textContent = game['frimvo.name'] || 'Not played yet';
   $('coins').textContent = game['frimvo.coins'] ?? '-';
   const list = $('devices');
-  list.replaceChildren(...devices.docs.map(d => {
-    const li = document.createElement('li'), what = document.createElement('span'), out = document.createElement('button');
-    const day = d.data().at?.toDate().toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
-    what.textContent = `${KINDS[d.data().kind] || 'Device'}${day ? ', since ' + day : ''}`;
-    out.type = 'button'; out.className = 'text-button'; out.textContent = 'Log out';
-    out.addEventListener('click', () => run(async () => {
-      await fb.deleteDoc(d.ref);
-      li.remove();
-      $('no-devices').hidden = list.children.length > 0;
-      say('Logged out. That device will ask for a new code within a minute or so.', 'good');
-    }));
-    li.append(what, out);
-    return li;
-  }));
+  list.replaceChildren(...devices.docs.map(d => deviceItem(d, () => { $('no-devices').hidden = list.children.length > 0; })));
   $('no-devices').hidden = devices.size > 0;
   $('game').hidden = false;
 }
@@ -189,10 +199,14 @@ async function eraseGame(user) {
 
 // ---------------------------------------------------------------- the code from the game
 
+let withGoogle = false;                           // opened by the game's CONTINUE WITH GOOGLE button (link.html#CODE-google)
+
 const cleanCode = text => text.toUpperCase().replace(/[^A-Z0-9]/g, '');
 
 function setUpLink() {
-  const typed = cleanCode(location.hash.slice(1)).slice(0, 6) || sessionStorage.getItem(CODE) || '';
+  const [given, way] = location.hash.slice(1).split('-');
+  const typed = cleanCode(given).slice(0, 6) || sessionStorage.getItem(CODE) || '';
+  withGoogle = way === 'google' && typed.length === 6;
   $('code').value = typed;
   history.replaceState(null, '', location.pathname);
   $('code').addEventListener('input', () => { $('code').value = cleanCode($('code').value).slice(0, 6); });
@@ -205,17 +219,44 @@ function setUpLink() {
     event.preventDefault();
     const code = cleanCode($('code').value);
     if (code.length !== 6) { say('Type the 6 letters and numbers shown in the game.'); return $('code').focus(); }
-    run(async () => {
-      const link = await fb.getDoc(fb.doc(store, 'links', code));
-      if (!link.exists()) return say(MESSAGES['permission-denied']);
-      const { device, kind } = link.data();
-      await fb.setDoc(fb.doc(store, 'devices', device), { owner: auth.currentUser.uid, code, kind, at: fb.serverTimestamp() });
-      sessionStorage.removeItem(CODE);
-      $('link').hidden = true;
-      $('done-kind').textContent = KINDS[kind] || 'device';
-      $('done').hidden = false;
-    });
+    run(() => linkGame(code));
   });
+  if (withGoogle) {
+    $('google-code').textContent = `${typed.slice(0, 3)} ${typed.slice(3)}`;
+    $('google').hidden = false;
+    $('google-go').addEventListener('click', () => run(async () => {
+      sessionStorage.setItem(CODE, typed);        // if Google can't finish it here, the login page brings you back
+      if (await googleHere()) await linkGame(typed);
+    }));
+    $('google-other').addEventListener('click', () => {
+      if (busy) return;
+      withGoogle = false;
+      $('google').hidden = true;
+      if (auth && auth.currentUser) showLink(auth.currentUser);
+      else { sessionStorage.setItem(CODE, typed); location.replace('login.html'); }
+    });
+  }
+}
+
+/** Google's own window. False: this email already has an account made another way, so log in that way first. */
+async function googleHere() {
+  try { await fb.signInWithPopup(auth, provider('google')); return true; } catch (error) {
+    if (error.code !== 'auth/account-exists-with-different-credential') throw error;
+    say('You already have an account with this email. Press "Log in another way" and log in the way you did before.');
+    return false;
+  }
+}
+
+/** Ties the headset or PC showing this code to the account that's logged in here. */
+async function linkGame(code) {
+  const link = await fb.getDoc(fb.doc(store, 'links', code));
+  if (!link.exists()) return say(MESSAGES['permission-denied']);
+  const { device, kind } = link.data();
+  await fb.setDoc(fb.doc(store, 'devices', device), { owner: auth.currentUser.uid, code, kind, at: fb.serverTimestamp() });
+  sessionStorage.removeItem(CODE);
+  $('link').hidden = $('google').hidden = true;
+  $('done-kind').textContent = KINDS[kind] || 'device';
+  $('done').hidden = false;
 }
 
 function showLink(user) {
@@ -231,25 +272,10 @@ function setUpAccount() {
     await fb.sendEmailVerification(auth.currentUser);
     say('Sent. Open the link in the email, then reload this page.', 'good');
   }));
-  $('delete').addEventListener('click', () => { say(''); $('delete-box').hidden = false; $('delete').hidden = true; });
-  $('delete-no').addEventListener('click', () => { say(''); $('delete-box').hidden = true; $('delete').hidden = false; });
-  $('delete-form').addEventListener('submit', event => {
-    event.preventDefault();
-    run(async () => {
-      // prove it's you first: a fresh login, the way this account logs in
-      const user = auth.currentUser, ways = user.providerData.map(p => p.providerId);
-      if (ways.includes('password')) await fb.reauthenticateWithCredential(user, fb.EmailAuthProvider.credential(user.email, $('delete-password').value));
-      else await fb.reauthenticateWithPopup(user, provider(ways.includes('google.com') ? 'google' : 'microsoft'));
-      await eraseGame(user);
-      await fb.deleteUser(user);
-      localStorage.removeItem(SEEN);
-      location.replace('index.html');
-    });
-  });
 }
 
 async function start() {
-  if (page === 'account') setUpAccount(); else if (page === 'link') setUpLink(); else setUpForms();
+  if (page === 'account') setUpAccount(); else if (page === 'link') setUpLink(); else if (page !== 'settings') setUpForms();
   if (!accountsReady) {
     say("Accounts aren't open yet.", 'note');
     document.querySelectorAll('main input, main button').forEach(e => { e.disabled = true; });
@@ -260,17 +286,27 @@ async function start() {
     const app = fb.initializeApp(firebaseConfig);
     auth = fb.getAuth(app);
     store = fb.getFirestore(app);
+    // on a shared computer: this tab only, for logins made from here on
+    if (localStorage.getItem(STAY) === 'no') await fb.setPersistence(auth, fb.browserSessionPersistence);
+    if (page === 'settings') {
+      const { setUp } = await import('./settings.js');
+      showSettings = setUp({ $, say, run, provider, eraseGame, deviceItem, microsoftReady, SEEN, STAY, fb, auth, store });
+    }
   } catch (error) {
     console.error(error);
     say("Can't reach the login service. Check your internet and reload the page.");
     return;
   }
   fb.onAuthStateChanged(auth, user => {
-    if (user) localStorage.setItem(SEEN, '1'); else localStorage.removeItem(SEEN);
+    const keep = localStorage.getItem(STAY) === 'no' ? sessionStorage : localStorage;
+    if (user) keep.setItem(SEEN, '1'); else { localStorage.removeItem(SEEN); sessionStorage.removeItem(SEEN); }
     if (page === 'account') {
       if (user) { showAccount(user); showGame(user).catch(error => { console.error(error.code || error); $('game-failed').hidden = false; }); }
       else if (!busy) location.replace('login.html');
+    } else if (page === 'settings') {
+      if (user) showSettings(); else if (!busy) location.replace('login.html');
     } else if (page === 'link') {
+      if (withGoogle) return;                    // its own button carries on
       if (user) showLink(user);
       else if (!busy) { sessionStorage.setItem(CODE, $('code').value); location.replace('login.html'); }
     }

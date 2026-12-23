@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · FRIMVO</title>
+<link rel="icon" href="img/favicon.png?v=2">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/account.js"></script>
+</head>
+<body class="account-page" data-page="settings">
+
+<nav>
+  <a class="brand" href="index.html"><img src="img/icon.png?v=2" alt="" width="36" height="36"> FRIMVO</a>
+  <div class="links"><a href="index.html#download">Download</a><a href="index.html#news">What's new</a><a class="account-link" href="account.html">Account</a></div>
+</nav>
+
+<main class="account-main settings-main">
+<div class="settings">
+  <h1>Settings</h1>
+  <div class="jump"><a href="#account-settings">Account</a><a href="#security">Security</a><a href="#privacy">Privacy</a></div>
+  <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+
+  <div id="settings" hidden>
+  <section id="account-settings" class="card auth" aria-labelledby="h-account">
+    <h2 id="h-account">Account</h2>
+
+    <div class="set">
+      <div class="set-text"><b>Email</b><span id="email-now"></span><span id="email-state" class="state"></span></div>
+      <div class="set-do"><button type="button" id="resend" class="text-button" hidden>Send confirmation</button><button type="button" class="text-button" data-open="email-form" id="email-change">Change</button></div>
+    </div>
+    <form id="email-form" class="set-form" novalidate hidden>
+      <label for="new-email">New email</label><input id="new-email" type="email" autocomplete="email">
+      <label for="email-password">Your password</label><input id="email-password" type="password" autocomplete="current-password">
+      <p class="hint">We send a link to the new address. Your email changes when you open it, and you log in again with the new one.</p>
+      <div class="buttons"><button type="submit" class="btn pc">Send the link</button><button type="button" class="btn plain" data-close="email-form">Cancel</button></div>
+    </form>
+
+    <div class="set">
+      <div class="set-text"><b>Google</b><span id="google-state"></span></div>
+      <div class="set-do"><button type="button" id="google-connect" class="text-button">Connect</button><button type="button" id="google-disconnect" class="text-button">Disconnect</button></div>
+    </div>
+    <div class="set" id="microsoft-row" hidden>
+      <div class="set-text"><b>Microsoft</b><span id="microsoft-state"></span></div>
+      <div class="set-do"><button type="button" id="microsoft-connect" class="text-button">Connect</button><button type="button" id="microsoft-disconnect" class="text-button">Disconnect</button></div>
+    </div>
+  </section>
+
+  <section id="security" class="card auth" aria-labelledby="h-security">
+    <h2 id="h-security">Security</h2>
+
+    <div class="set">
+      <div class="set-text"><b>Password</b><span id="password-state"></span></div>
+      <div class="set-do"><button type="button" class="text-button" data-open="password-form" id="password-change">Change</button></div>
+    </div>
+    <form id="password-form" class="set-form" novalidate hidden>
+      <input type="email" id="password-user" autocomplete="username" hidden>
+      <div id="old-password-row"><label for="old-password">Password you have now</label><input id="old-password" type="password" autocomplete="current-password"></div>
+      <label for="new-password">New password</label>
+      <div class="password"><input id="new-password" type="password" autocomplete="new-password" minlength="8"><button type="button" data-show="new-password" aria-pressed="false">Show</button></div>
+      <p class="hint">At least 8 characters.</p>
+      <label for="new-password-again">New password again</label><input id="new-password-again" type="password" autocomplete="new-password">
+      <p class="hint" id="password-note"></p>
+      <div class="buttons"><button type="submit" class="btn pc" id="password-save">Change password</button><button type="button" class="btn plain" data-close="password-form">Cancel</button></div>
+    </form>
+
+    <div class="set column">
+      <div class="set-text"><b>Headsets and PCs</b><span>Everything that can play with this account.</span></div>
+      <ul id="devices" class="devices"></ul>
+      <p id="no-devices" class="small" hidden>None. Start FRIMVO and it shows you a code to log in with.</p>
+      <p id="devices-failed" class="small" hidden>Can't load this right now. Reload the page to try again.</p>
+      <button type="button" id="logout-devices" class="text-button" hidden>Log out all of them</button>
+    </div>
+
+    <div class="set">
+      <label class="set-text" for="stay"><b>Stay logged in on this browser</b><span>Turn this off on a shared computer. You're then logged out when you close the browser.</span></label>
+      <div class="set-do"><input type="checkbox" id="stay" class="switch-box" role="switch"></div>
+    </div>
+
+    <div class="set">
+      <div class="set-text"><b>Last login on the website</b><span id="last-login"></span></div>
+      <div class="set-do"><button type="button" id="logout" class="text-button">Log out</button></div>
+    </div>
+  </section>
+
+  <section id="privacy" class="card auth" aria-labelledby="h-privacy">
+    <h2 id="h-privacy">Privacy</h2>
+
+    <div class="set">
+      <div class="set-text"><b>Your data</b><span>A file with everything saved for your account: your email, progress, friends and devices.</span></div>
+      <div class="set-do"><button type="button" id="download-data" class="text-button">Download</button></div>
+    </div>
+    <div class="set">
+      <div class="set-text"><b>On this browser</b><span>Only what keeps you logged in. No ads, no tracking and no analytics.</span></div>
+    </div>
+    <div class="set">
+      <div class="set-text"><b>The rules</b><span><a href="privacy.html">Privacy policy</a> and <a href="terms.html">terms</a></span></div>
+    </div>
+    <div class="set">
+      <div class="set-text"><b>Delete account</b><span>Erases your account, coins, cosmetics, friends and player ID for good.</span></div>
+      <div class="set-do"><button type="button" class="text-button danger" data-open="delete-form" id="delete">Delete</button></div>
+    </div>
+    <form id="delete-form" class="set-form" novalidate hidden>
+      <p><b>Delete your account for good?</b> Your headset and PC are logged out too. This can't be undone.</p>
+      <div id="delete-password-row"><label for="delete-password">Your password</label><input id="delete-password" type="password" autocomplete="current-password"></div>
+      <div class="buttons"><button type="submit" class="btn danger">Delete account</button><button type="button" class="btn plain" data-close="delete-form">Keep it</button></div>
+    </form>
+  </section>
+  <p class="made" id="made"></p>
+  </div>
+</div>
+</main>
+
+<noscript><p class="message note">Turn on JavaScript to log in.</p></noscript>
+</body>
+</html>

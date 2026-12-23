@@ -1,23 +1,23 @@
 {
-  "version": "0.6.0",
-  "build": 32,
-  "label": "BETA 0.6.0 B32",
+  "version": "0.6.1",
+  "build": 33,
+  "label": "BETA 0.6.1 B33",
   "released": "2026-12-23",
   "notes": [
-    "NEW: log in to play. Make an account on the website, then type the code FRIMVO shows you",
-    "NEW: your progress is saved to your account and is the same on Quest and PC",
-    "NEW: already have progress on both? You keep the cosmetics and friends from both, and the higher coin amount",
-    "NEW: log out on the computer's NAME page, or on your account page on the website",
-    "FIX: the website address on the update screen was shown in capitals, which didn't work when typed"
+    "NEW: three ways to log in: the code, your email and password typed in the game, or Continue with Google",
+    "NEW: a Settings page on the website: change your email or password, log out devices, download your data or delete your account",
+    "FIX: the grinder has a big START/STOP button on both sides, and it shreds what you drop in",
+    "FIX: the guillotine holds a frimvo in place, and DROP cuts the head off",
+    "FIX: in Infection, the last frimvo caught no longer turns into a Yeti in the lobby"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b32/FRIMVO_PCVR_B32.zip",
-    "size": 379582526,
-    "sha256": "5A3C2E78E1827F2B8BA448B35ED1B15CF0876832AE9562129F76786E31EC8E45"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b33/FRIMVO_PCVR_B33.zip",
+    "size": 379623309,
+    "sha256": "C7C13906D3AB41C2AE1726F18BA7685BC78C0AFB3622FBF6C7BE217AF0A6D3A0"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b32/FRIMVO_Quest_B32.apk",
-    "size": 276566691,
-    "sha256": "48D8EF950215E3742F2AC8E0D5A0BC17CFF2562BB27AD60C264C7616EEAB39E0"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b33/FRIMVO_Quest_B33.apk",
+    "size": 276729323,
+    "sha256": "10FFEF5CCA8E23FC025465A937CAF397A716675EDCEDA75251647F2BD5192D3F"
   }
 }
