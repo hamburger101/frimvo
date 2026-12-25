@@ -1,23 +1,34 @@
 {
-  "version": "0.6.1",
-  "build": 33,
-  "label": "BETA 0.6.1 B33",
-  "released": "2026-12-23",
+  "version": "0.6.2",
+  "build": 34,
+  "label": "BETA 0.6.2 B34",
+  "released": "2026-12-25",
   "notes": [
-    "NEW: three ways to log in: the code, your email and password typed in the game, or Continue with Google",
-    "NEW: a Settings page on the website: change your email or password, log out devices, download your data or delete your account",
-    "FIX: the grinder has a big START/STOP button on both sides, and it shreds what you drop in",
-    "FIX: the guillotine holds a frimvo in place, and DROP cuts the head off",
-    "FIX: in Infection, the last frimvo caught no longer turns into a Yeti in the lobby"
+    "NEW: 4 daily quests: survive a round of Be the Monster, play 3 rounds, behead 5 frimvos, grind up 3 frimvos",
+    "NEW: TURNING in SETTINGS: snap 45, snap 30 or smooth",
+    "NEW: \"LAST ONE\" card when you're the last frimvo alive in Be the Monster",
+    "NEW: blood pools and drag trails look real, on dark floors too",
+    "FIX: your frimvo froze for others after the headset slept",
+    "FIX: Be the Monster rounds could disagree between players, and the host missed the winner card",
+    "FIX: punches in the Sandbox stopped counting when another player took over a frimvo",
+    "FIX: hits in PVP no longer land when you've left the fight",
+    "FIX: joining a room could hang; it now gives up after 30 seconds",
+    "FIX: a mic that failed to start stayed dead; it now keeps trying",
+    "FIX: controllers jumping after losing tracking",
+    "FIX: FrimCAM videos were lost when the headset slept while recording",
+    "FIX: your own head could turn black when you were knocked down",
+    "FIX: fur no longer pokes through clothes on knocked-down frimvos",
+    "FIX: rude names aren't allowed",
+    "FIX: less lag from things far away and from tearing frimvos apart"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b33/FRIMVO_PCVR_B33.zip",
-    "size": 379623309,
-    "sha256": "C7C13906D3AB41C2AE1726F18BA7685BC78C0AFB3622FBF6C7BE217AF0A6D3A0"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b34/FRIMVO_PCVR_B34.zip",
+    "size": 379643140,
+    "sha256": "012E551B50E3382E66AA73F9BEAC6D372D607090BA30CFF37C10FA0FBCB2E108"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b33/FRIMVO_Quest_B33.apk",
-    "size": 276729323,
-    "sha256": "10FFEF5CCA8E23FC025465A937CAF397A716675EDCEDA75251647F2BD5192D3F"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b34/FRIMVO_Quest_B34.apk",
+    "size": 276806323,
+    "sha256": "33284101FD2DA2D9A3CF21B6D509064D1F030F8719586F7E42BBC19E7ECDE516"
   }
 }
