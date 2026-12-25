@@ -1,34 +1,27 @@
 {
-  "version": "0.6.2",
-  "build": 34,
-  "label": "BETA 0.6.2 B34",
+  "version": "0.6.3",
+  "build": 35,
+  "label": "BETA 0.6.3 B35",
   "released": "2026-12-25",
   "notes": [
-    "NEW: 4 daily quests: survive a round of Be the Monster, play 3 rounds, behead 5 frimvos, grind up 3 frimvos",
-    "NEW: TURNING in SETTINGS: snap 45, snap 30 or smooth",
-    "NEW: \"LAST ONE\" card when you're the last frimvo alive in Be the Monster",
-    "NEW: blood pools and drag trails look real, on dark floors too",
-    "FIX: your frimvo froze for others after the headset slept",
-    "FIX: Be the Monster rounds could disagree between players, and the host missed the winner card",
-    "FIX: punches in the Sandbox stopped counting when another player took over a frimvo",
-    "FIX: hits in PVP no longer land when you've left the fight",
-    "FIX: joining a room could hang; it now gives up after 30 seconds",
-    "FIX: a mic that failed to start stayed dead; it now keeps trying",
-    "FIX: controllers jumping after losing tracking",
-    "FIX: FrimCAM videos were lost when the headset slept while recording",
-    "FIX: your own head could turn black when you were knocked down",
-    "FIX: fur no longer pokes through clothes on knocked-down frimvos",
-    "FIX: rude names aren't allowed",
-    "FIX: less lag from things far away and from tearing frimvos apart"
+    "NEW: hand tracking is out of the experimental stage and on by default: put your controllers down and play with your hands",
+    "NEW: hands and controllers switch by themselves, even if your controllers are left on a desk",
+    "NEW: turn with your bare hands: pinch and pull sideways",
+    "NEW: your frimvo's fingers follow your real fingers",
+    "NEW: Quest 3 and 3S keep following your hands when the cameras can't see them (it asks once for body tracking)",
+    "NEW: a card shows the hand gestures the first time you use your hands",
+    "NEW: point and pinch on the login screen",
+    "FIX: fast swings with bare hands no longer drop what you're holding",
+    "FIX: a hand the headset loses rests at your side instead of jumping around"
   ],
   "pcvr": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b34/FRIMVO_PCVR_B34.zip",
-    "size": 379643140,
-    "sha256": "012E551B50E3382E66AA73F9BEAC6D372D607090BA30CFF37C10FA0FBCB2E108"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b35/FRIMVO_PCVR_B35.zip",
+    "size": 379808198,
+    "sha256": "39437F9F8E3DD70FD9E35CF24EFBC9110DB016B1BA48888D5EDDA72A75EDE032"
   },
   "quest": {
-    "url": "https://github.com/hamburger101/frimvo/releases/download/b34/FRIMVO_Quest_B34.apk",
-    "size": 276806323,
-    "sha256": "33284101FD2DA2D9A3CF21B6D509064D1F030F8719586F7E42BBC19E7ECDE516"
+    "url": "https://github.com/hamburger101/frimvo/releases/download/b35/FRIMVO_Quest_B35.apk",
+    "size": 277071127,
+    "sha256": "6EF762CC3AC6697C1E653C502F9D854CCA38A75E6999743CE7F48C0E508BD7E0"
   }
 }
